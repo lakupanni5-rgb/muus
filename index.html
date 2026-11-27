@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+  <meta charset="UTF-8">
+  <title>Muusika KT kordamine</title>
+  <style>
+    body { font-family: sans-serif; max-width: 600px; margin: 40px auto; line-height: 1.6; }
+    .kaart { border: 1px solid #ccc; padding: 20px; border-radius: 8px; }
+    button { padding: 10px 15px; margin-top: 10px; cursor: pointer; }
+  </style>
+</head>
+<body>
+
+  <h1>Muusika kontrolltöö</h1>
+  <div class="kaart">
+    <p><strong>1. Mitu joont on noodijoonestikus?</strong></p>
+    <button onclick="kontrolli(false)">4 joont</button>
+    <button onclick="kontrolli(true)">5 joont</button>
+    <button onclick="kontrolli(false)">6 joont</button>
+    <p id="tulemus"></p>
+  </div>
+
+  <script>
+    function kontrolli(onOige) {
+      const tekst = document.getElementById("tulemus");
+      if (onOige) {
+        tekst.textContent = "Õige vastus!";
+        tekst.style.color = "green";
+      } else {
+        tekst.textContent = "Vale vastus, proovi uuesti.";
+        tekst.style.color = "red";
+      }
+    }
+  </script>
+
+</body>
+</html>
